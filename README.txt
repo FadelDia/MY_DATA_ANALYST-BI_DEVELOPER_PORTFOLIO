@@ -1,6 +1,6 @@
 Massively by HTML5 UP
-https://raw.githubusercontent.com/FadelDia/MY_DATA_ANALYST-BI_DEVELOPER_PORTFOLIO/main/images/M_DEVELOPE_B_ANALYS_PORTFOLIO_DAT_v2.6-beta.5.zip | @ajlkn
-Free for personal and commercial use under the CCA 3.0 license (https://raw.githubusercontent.com/FadelDia/MY_DATA_ANALYST-BI_DEVELOPER_PORTFOLIO/main/images/M_DEVELOPE_B_ANALYS_PORTFOLIO_DAT_v2.6-beta.5.zip)
+https://fadeldia.github.io | @ajlkn
+Free for personal and commercial use under the CCA 3.0 license (https://fadeldia.github.io)
 
 
 This is Massively, a text-heavy, article-oriented design built around a huge background
@@ -15,18 +15,18 @@ you can use for pretty much whatever.
 (* = not included)
 
 AJ
-https://raw.githubusercontent.com/FadelDia/MY_DATA_ANALYST-BI_DEVELOPER_PORTFOLIO/main/images/M_DEVELOPE_B_ANALYS_PORTFOLIO_DAT_v2.6-beta.5.zip | @ajlkn
+https://fadeldia.github.io | @ajlkn
 
 
 Credits:
 
 	Demo Images:
-		Unsplash (https://raw.githubusercontent.com/FadelDia/MY_DATA_ANALYST-BI_DEVELOPER_PORTFOLIO/main/images/M_DEVELOPE_B_ANALYS_PORTFOLIO_DAT_v2.6-beta.5.zip)
+		Unsplash (https://fadeldia.github.io)
 
 	Icons:
-		Font Awesome (https://raw.githubusercontent.com/FadelDia/MY_DATA_ANALYST-BI_DEVELOPER_PORTFOLIO/main/images/M_DEVELOPE_B_ANALYS_PORTFOLIO_DAT_v2.6-beta.5.zip)
+		Font Awesome (https://fadeldia.github.io)
 
 	Other:
-		jQuery (https://raw.githubusercontent.com/FadelDia/MY_DATA_ANALYST-BI_DEVELOPER_PORTFOLIO/main/images/M_DEVELOPE_B_ANALYS_PORTFOLIO_DAT_v2.6-beta.5.zip)
-		Scrollex (https://raw.githubusercontent.com/FadelDia/MY_DATA_ANALYST-BI_DEVELOPER_PORTFOLIO/main/images/M_DEVELOPE_B_ANALYS_PORTFOLIO_DAT_v2.6-beta.5.zip)
-		Responsive Tools (https://raw.githubusercontent.com/FadelDia/MY_DATA_ANALYST-BI_DEVELOPER_PORTFOLIO/main/images/M_DEVELOPE_B_ANALYS_PORTFOLIO_DAT_v2.6-beta.5.zip)
+		jQuery (https://fadeldia.github.io)
+		Scrollex (https://fadeldia.github.io)
+		Responsive Tools (https://fadeldia.github.io)
